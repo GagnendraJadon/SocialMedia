@@ -1,0 +1,24 @@
+.app-container {
+  display: flex;
+}
+.content {
+  width: 100%;
+}
+.sidebar {
+  min-height: 800px;
+}
+.post-card {
+  min-width: 30 rem;
+  margin: 20px 50px;
+}
+.hashtag {
+  margin: 0px 3px;
+}
+.reactions {
+  margin: 10px 10px;
+}
+.create-post {
+  width: 80%;
+  margin-left: 10%;
+  margin-top: 50px;
+}
